@@ -115,11 +115,13 @@ From this point on, these environment variables will be available in every new t
 ### 4. Verify Setup
 
 ```bash
-# Open the website
+# Start the local server
 npm run dev
+```
 
 Open: **http://localhost:3000/pages/index.html**
 
+```bash
 # In another terminal, launch Claude Code
 claude
 ```
@@ -170,12 +172,14 @@ novatech-demo/
 ├── .claude/
 │   ├── agents/         # Subagent definitions
 │   ├── skills/         # Custom skills
-│   ├── commands/       # Slash commands
+│   ├── rules/          # Path-specific rules
 │   ├── enterprise-templates/
 │   └── settings.json   # Hooks configuration
 ├── .mcp.json           # MCP server configuration
 └── CLAUDE.md           # Project context
 ```
+
+For details on pages, styles, scripts, and tests, see [Architecture](docs/architecture.md).
 
 ## Available Commands
 

@@ -1,5 +1,9 @@
 # NovaTech Solutions
 
+## Language
+
+- Antworte dem Benutzer immer auf Deutsch.
+
 ## Project Overview
 
 NovaTech Solutions is a tech consultancy website. This project demonstrates advanced Claude Code features for the Pluralsight course.
