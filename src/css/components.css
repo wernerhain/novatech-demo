@@ -144,12 +144,6 @@
   margin-bottom: var(--spacing-6);
 }
 
-.footer__logo {
-  font-size: var(--font-size-xl);
-  font-weight: var(--font-weight-bold);
-  color: white;
-}
-
 .footer__tagline {
   margin-top: var(--spacing-2);
   color: var(--color-secondary-400);
